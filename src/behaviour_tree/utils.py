@@ -20,7 +20,8 @@ def display_tree_struct(root: py_trees.behaviour.Behaviour, **kwargs):
             with_blackboard_variables=True,
             with_qualified_names=True,
         )
-        contents.append(SVG(dot.create_svg()))
+        svg = dot.pipe(format="svg", encoding="utf-8")
+        contents.append(SVG(svg))
 
     if show_text:
         text = py_trees.display.ascii_tree(root, show_status=True)
