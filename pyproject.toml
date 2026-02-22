@@ -12,6 +12,7 @@ dependencies = [
     "isort==5.13.2",
     "pylint==3.2.6",
     "mypy==1.8.0",
+    "ansi2html>=1.9.2",
 ]
 
 #[tool.setuptools]
